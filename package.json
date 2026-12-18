@@ -1,0 +1,9 @@
+{
+  "name": "squadlink-relay",
+  "version": "2.2.0",
+  "description": "Relais SquadLink (positions, pings, cosmétiques, messages, appels audio/vidéo)",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "test": "node test.js" },
+  "dependencies": { "ws": "^8.18.0" },
+  "license": "MIT"
+}

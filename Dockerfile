@@ -1,5 +1,7 @@
-FROM eclipse-temurin:21-jre-alpine
+FROM node:20-alpine
 WORKDIR /app
-COPY squadlink-relay.jar .
-# The cloud host sets $PORT; the relay reads it automatically.
-CMD ["java", "-Xmx128m", "-jar", "squadlink-relay.jar"]
+COPY package*.json ./
+RUN npm install --omit=dev
+COPY server.js ./
+EXPOSE 8765
+CMD ["node", "server.js"]
